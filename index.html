@@ -7,14 +7,32 @@
     <title>Catálogo de filmes</title>
     <link rel="stylesheet" href="./src/css/main.css"
 </head>
-<body>
-<!--Cabeçalho-->
-<header></header>
-<!--conteúdo principal-->
-<main>
-    <h1>Catálogo de filmes</h1>
+    <header class="header-title">
+        <h1>Catálogo de Filmes</h1>
+        <p class="header-title__description">Sinopse, trailers e informações dos filmes de 2026</p>
+    </header>
+    <!-- conteúdo principal -->
+    <main class="main-content">
+        <h2 class="main-title">Filmes em Destaque</h2>
+        <p class="main-text">Confira algumas produções cinematográficas lançadas em novembro de 2026</p>
+        <table class="table-filmes">
+            <!-- descrição da tabela para leitores de tela -->
+            <caption class="table-filmes__title">
+                <strong>Tabela de sinopse e informações cinematográficas</strong>
+            </caption>
 
-</main>
+            <!-- cabeçalho da tabela -->
+            <thead class="table-filmes__header">
+                <tr>
+                    <th scope="col" class="table-filmes__cartaz">Cartaz</th>
+                    <th scope="col" class="table-filmes__descricao">Descrição</th>
+                    <th scope="col" class="table-filmes__tailer">Trailer</th>
+                    <th scope="col" class="table-filmes__atores">Atores</th>
+                    <th scope="col" class="table-filmes__lancamento">Lançamento</th>
+                    <th scope="col" class="table-filmes__periodo">Período em Cartaz </th>
+                    <th scope="col" class="table-filmes__audio">Narração</th>
+                </tr>
+            </thead>
 <!--rodapé-->
 <footer></footer>
 </body>
