@@ -14,7 +14,7 @@ Meu objetivo aqui foi ir além de uma página estática simples: busquei constru
 
 ## 📋 O que o Projeto Faz
 
-A aplicação apresenta uma curadoria dos principais lançamentos cinematográficos de novembro e dezembro de 2026 (*Godzilla Minus Zero*, *Ebenezer e os Fantasmas do Natal*, *Jogos Vorazes: Amanhecer na Colheita* e *Vingadores: Doutor Destino*), reunindo em um só lugar:
+A aplicação apresenta uma curadoria dos principais lançamentos de terror de  2026 (*TUDO PODE SER VITO* *OUTRA MAMÃE* *RESIDENT EVIL* *OBSESSÃO*), reunindo em um só lugar:
 
 * **Cartazes ilustrativos** e **sinopses completas**.
 * **Elenco principal** organizado em listas estruturadas.
@@ -46,44 +46,10 @@ Durante o desenvolvimento, priorizei a qualidade estrutural do código pensando 
 
 ---
 
-## 📁 Estrutura de Pastas
-
-```text
-📦 catalogo-filmes-2026
- ┣ 📂 audios
- ┃ ┣ 📜 ebenezer.mp3
- ┃ ┣ 📜 godzilla.mp3
- ┃ ┣ 📜 jogos-vorazes.mp3
- ┃ ┗ 📜 vingadores.mp3
- ┣ 📜 index.html
- ┣ 📜 style.css
- ┗ 📜 README.md
-```
-
----
-
-## 🚀 Como Executar Localmente
-
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com
-   ```
-
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd catalogo-filmes-2026
-   ```
-
-3. **Abra no navegador:**
-   * Dê um duplo clique no arquivo `index.html`, ou
-   * Abra a pasta no **VS Code**, clique com o botão direito em `index.html` e selecione **"Open with Live Server"**.
-
----
 
 ## 📬 Contato
 
 Estou em busca de oportunidades para aplicar e expandir meus conhecimentos em desenvolvimento web. Vamos conversar!
 
-* **LinkedIn:** [Seu Nome](https://linkedin.com)
-* **GitHub:** [@seu-usuario](https://github.com)
-* **E-mail:** seu.email@exemplo.com
+* **GitHub:** ilopes-max
+* **E-mail:** i.lopes@edu.senai.br
