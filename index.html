@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Catálogo de filmes">
     <title>Catálogo de filmes</title>
-    <link rel="stylesheet" href="./src/css/main.css"
-</head>
+    <link rel="stylesheet" href="./src/css/main.css" </head>
     <header class="header-title">
         <h1>Catálogo de Filmes</h1>
         <p class="header-title__description">Sinopse, trailers e informações dos filmes de 2026</p>
@@ -14,7 +14,7 @@
     <!-- conteúdo principal -->
     <main class="main-content">
         <h2 class="main-title">Filmes em Destaque</h2>
-        <p class="main-text">Confira algumas produções cinematográficas lançadas em novembro de 2026</p>
+        <p class="main-text">Confira algumas produções cinematográficas lançadas em 2026</p>
         <table class="table-filmes">
             <!-- descrição da tabela para leitores de tela -->
             <caption class="table-filmes__title">
@@ -33,7 +33,71 @@
                     <th scope="col" class="table-filmes__audio">Narração</th>
                 </tr>
             </thead>
-<!--rodapé-->
-<footer></footer>
-</body>
+            <!-- corpo da tabela -->
+            <tbody class="table-filmes__body">
+                <tr>
+                    <td><img src="./src/img/tudo pode ser visto.webp" alt="Capa do filme tudo pode ser visto"
+                            class="table-filmes__img"></td>
+                    <td> <strong>TUDO PODE SER VISTO</strong><br>
+                        Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Vale do Silício,
+                        Elizabeth Holmes,
+                        convida uma equipe de filmagem cética para documentar cada passo seu.
+                        O que começa como um retrato íntimo de uma criminosa enigmática se transforma em uma jornada
+                        alucinante de três anos rumo ao abismo.</td>
+                    <td><iframe aria-label="Trailer do filme Tudo pode ser visto" class="table-filmes__video"
+                            width="560" height="315" src="https://www.youtube.com/embed/SRIfMnMrzsg?si=Z7Dz3i42uMV6oxmi"
+                            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; 
+clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                    <td>
+                        <ul>
+                            <li>Elizabeth Holmes</li>
+                            <li>Nathan Fielder</li>
+                            <li>Billy Evans</li>
+                            <li>Amanda Seyfried</li>
+                            <li>Christopher Abbott</li>
+                        </ul>
+                    </td>
+                    <td>26 de novembro de 2026</td>
+                    <td>Dezembro 2026</td>
+                    <td><audio aria-label="Narração da sinopse tudo pode ser visto"
+                            src="./src/audio/tudo-pode-ser-visto.mp3" controls></audio></td>
+                </tr>
+                <tr>
+                    <td><img src="./src/img/resident evil.webp" alt="Capa do filme resident evil"
+                            class="table-filmes__img"></td>
+                    <td> <strong>RESIDENT EVIL</strong><br>
+                        Bryan, um tranquilo entregador de órgãos, é enviado para uma entrega noturna no Hospital Geral
+                        de Raccoon City.
+                        No caminho por uma estrada montanhosa coberta de neve, ele acidentalmente atropela uma mulher
+                        desconhecida.
+                        Ela sobrevive, mas algo está muito errado. Ao tentar ajudar, Bryan se depara com um surto em
+                        larga escala envolvendo mutações horríveis com tentáculos
+                        e monstruosidades bioengenheiradas.</td>
+                    <td><iframe aria-label="Trailer do filme Tudo pode ser visto" class="table-filmes__video"
+                            width="560" height="315" src="https://www.youtube.com/embed/M-WFfF2ETgk?si=ycZsrFe0648z2s7L"
+                            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; 
+gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td>
+                        <ul>
+                            <li>Austin Abrams</li>
+                            <li>Paul Walter Hauser</li>
+                            <li>Zach Cherry</li>
+                            <li>Kali Reis</li>
+                            <li>Johnno Wilson</li>
+                        </ul>
+                    </td>
+                    <td>Setembro de 2026</td>
+                    <td>Dezembro 2026</td>
+                    <td><audio aria-label="Narração da sinopse resident evil"
+                            src="./src/audio/resident-evil.mp3" controls></audio></td>
+                </tr>
+
+
+        </table>
+        <!--rodapé-->
+        <footer></footer>
+        </body>
+
 </html>
